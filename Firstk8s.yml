@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pahilo-pod
+spec:
+  containers:
+    - name: pahilo-container
+      image: nginx:latest
+      ports:
+        - containerPort: 80
+
